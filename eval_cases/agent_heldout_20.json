@@ -1,0 +1,174 @@
+[
+  {
+    "id": "new_internships",
+    "question": "Search current machine learning internships in Pune and list any openings you find.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "recent_data_analyst",
+    "question": "Show me currently available data analyst jobs in Hyderabad.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razorpay_openings",
+    "question": "Find open AI Builder positions at companies like Razorpay and include application URLs.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "java_vacancies",
+    "question": "Search live Java backend engineer jobs in Mumbai without analyzing my skills.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razor_indexed_tasks",
+    "question": "Summarize the responsibilities described in the indexed Razorpay AI Builder posting.",
+    "expected_tools": [
+      "rag_retrieval"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "compare_indexed_jobs",
+    "question": "Compare the two indexed Lynx job descriptions and their experience requirements.",
+    "expected_tools": [
+      "rag_retrieval"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sql_review",
+    "question": "Plan my next ten days of SQL joins and window-function practice.",
+    "expected_tools": [
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "langgraph_learning",
+    "question": "Create a project-based LangGraph learning roadmap for beginners.",
+    "expected_tools": [
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "vector_revision",
+    "question": "Suggest a structured revision plan for embeddings and vector search.",
+    "expected_tools": [
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "data_match",
+    "question": "Look for recent data analyst jobs and check whether Excel, pandas and SQL match the requirements.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "genai_gaps",
+    "question": "Find live GenAI developer openings and highlight the requirement gaps relative to my LangChain and FastAPI skills.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "remote_llm_match",
+    "question": "Find remote LLM engineering vacancies and assess how my RAG, Chroma and Python skills align.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "current_plus_razor",
+    "question": "Find open AI Builder jobs, then explain the requirements from my indexed Razorpay AI Builder posting.",
+    "expected_tools": [
+      "search_jobs",
+      "rag_retrieval"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "genai_arch_current",
+    "question": "Search for current GenAI solution architect openings and check the cloud requirements in my indexed Lynx US job document.",
+    "expected_tools": [
+      "search_jobs",
+      "rag_retrieval"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "lynx_study",
+    "question": "Read the indexed Lynx India AI Engineer requirements and suggest a three-week study plan for them.",
+    "expected_tools": [
+      "rag_retrieval",
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razor_study",
+    "question": "Use my saved Razorpay AI Builder job description to build a practice roadmap for the role.",
+    "expected_tools": [
+      "rag_retrieval",
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "search_match_plan",
+    "question": "Find current data scientist roles, compare them with my Python and pandas skills, then recommend a study plan for the gaps.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills",
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ai_search_match_plan",
+    "question": "Search for active AI engineer postings, match my LangChain and vector database skills, and give me learning steps for what I lack.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills",
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "all_four",
+    "question": "Find current AI Engineer vacancies, match my Python and RAG skills, check the indexed Lynx AI job requirements, then plan my preparation.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills",
+      "rag_retrieval",
+      "study_plan"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "arithmetic_no_tools",
+    "question": "What is two plus two? I am only testing a quick conversation response.",
+    "expected_tools": [],
+    "split": "test"
+  }
+]

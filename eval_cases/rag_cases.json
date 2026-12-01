@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lynx_ai_engineer_india",
+    "question": "According to the Lynx Analytics AI Engineer (India) job description, what responsibilities and qualifications are described?",
+    "kind": "job",
+    "k": 5,
+    "expected_sources": ["Lynx Analytics — AI Engineer (India)"],
+    "expected_answer_terms": []
+  },
+  {
+    "id": "lynx_genai_architect_us",
+    "question": "What does the Lynx Analytics Solution Architect - GenAI, Data & Applications (US) posting say about the role and its requirements?",
+    "kind": "job",
+    "k": 5,
+    "expected_sources": ["Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"],
+    "expected_answer_terms": []
+  },
+  {
+    "id": "razorpay_ai_builder",
+    "question": "What duties and qualifications are specified in the Razorpay AI Builder job posting?",
+    "kind": "job",
+    "k": 5,
+    "expected_sources": ["Razorpay — AI Builder"],
+    "expected_answer_terms": []
+  }
+]

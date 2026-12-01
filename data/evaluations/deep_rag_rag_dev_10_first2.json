@@ -1,0 +1,104 @@
+{
+  "kind": "rag",
+  "created_at_utc": "2026-10-31T14:03:51.765984+00:00",
+  "judge": "groq/openai/gpt-oss-120b",
+  "dataset_size": 2,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 2,
+    "failed_cases": 0,
+    "hit_at_k": 1.0,
+    "precision_at_k": 0.4,
+    "recall_at_k": 1.0,
+    "reciprocal_rank": 1.0,
+    "citations_present": 1.0,
+    "citation_numbers_valid": 1.0,
+    "answer_term_coverage": 1.0
+  },
+  "deepeval_summary": {
+    "faithfulness": {
+      "mean": 1.0,
+      "judged": 2,
+      "total": 2
+    },
+    "answer_relevancy": {
+      "mean": 1.0,
+      "judged": 2,
+      "total": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "lynx_api_frameworks",
+      "custom": {
+        "id": "lynx_api_frameworks",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context. Great job!"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, earning a perfect relevancy rating."
+        }
+      }
+    },
+    {
+      "id": "lynx_rag_tasks",
+      "custom": {
+        "id": "lynx_rag_tasks",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the actual output perfectly aligns with the retrieval context, with no contradictions detected."
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the response directly answered the question about the hands‑on RAG pipeline tasks without any irrelevant content, demonstrating perfect relevance."
+        }
+      }
+    }
+  ]
+}

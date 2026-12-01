@@ -1,0 +1,205 @@
+
+[
+  {
+    "id": "lynx_experience",
+    "question": "For Lynx's India AI engineer position, how much software or ML engineering and LLM experience is requested?",
+    "expected_sources": [
+      "Lynx Analytics — AI Engineer (India)"
+    ],
+    "expected_answer_terms": [
+      "2–4 years",
+      "at least 1 year"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "explicit",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8647303002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "lynx_feedback",
+    "question": "What sources of feedback are used to debug and improve Lynx engineering AI systems?",
+    "expected_sources": [
+      "Lynx Analytics — AI Engineer (India)"
+    ],
+    "expected_answer_terms": [
+      "evaluation results",
+      "production feedback"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "hard",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8647303002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "architect_cloud",
+    "question": "Which major public cloud vendors are named for the Lynx US architecture role?",
+    "expected_sources": [
+      "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+    ],
+    "expected_answer_terms": [
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "paraphrase",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8729084002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "architect_industry",
+    "question": "Which regulated industry background does Lynx describe as an advantage for its US architect?",
+    "expected_sources": [
+      "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+    ],
+    "expected_answer_terms": [
+      "life sciences",
+      "healthcare"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "hard",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8729084002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razor_background",
+    "question": "Is the Razorpay AI Builder vacancy restricted to traditional software engineers, or can other backgrounds apply?",
+    "expected_sources": [
+      "Razorpay — AI Builder"
+    ],
+    "expected_answer_terms": [
+      "product",
+      "data",
+      "business"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "paraphrase",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744950005"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razor_problem_impact",
+    "question": "How are AI Builders expected to judge whether a business problem is worth solving at Razorpay?",
+    "expected_sources": [
+      "Razorpay — AI Builder"
+    ],
+    "expected_answer_terms": [
+      "time",
+      "money",
+      "risk"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "hard",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744950005"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "razor_nice_to_have",
+    "question": "Which industry or go-to-market backgrounds are described as useful extras for Razorpay AI Builders?",
+    "expected_sources": [
+      "Razorpay — AI Builder"
+    ],
+    "expected_answer_terms": [
+      "fintech",
+      "payments"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "explicit",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744950005"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "compare_agent_architecture",
+    "question": "How do the India engineering and US architecture jobs at Lynx differ in their work on agentic systems and retrieval?",
+    "expected_sources": [
+      "Lynx Analytics — AI Engineer (India)",
+      "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+    ],
+    "expected_answer_terms": [
+      "agentic",
+      "retrieval"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "cross_source",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8647303002",
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8729084002"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "compare_lynx_razor",
+    "question": "How does Lynx's India engineering focus on software practices differ from Razorpay's expectations around shipping and adoption?",
+    "expected_sources": [
+      "Lynx Analytics — AI Engineer (India)",
+      "Razorpay — AI Builder"
+    ],
+    "expected_answer_terms": [
+      "Python",
+      "adopted"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "cross_source",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8647303002",
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744950005"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "compare_all_three",
+    "question": "Compare the practical implementation expectations in the three indexed positions: Lynx India AI Engineer, Lynx US Architect and Razorpay AI Builder.",
+    "expected_sources": [
+      "Lynx Analytics — AI Engineer (India)",
+      "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+      "Razorpay — AI Builder"
+    ],
+    "expected_answer_terms": [
+      "agentic",
+      "prototypes",
+      "v1"
+    ],
+    "k": 5,
+    "kind": "job",
+    "category": "cross_source",
+    "label_status": "verified_against_public_posting_check_local_copy",
+    "source_urls": [
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8647303002",
+      "https://job-boards.greenhouse.io/lynxanalytics/jobs/8729084002",
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744950005"
+    ],
+    "split": "test"
+  }
+]

@@ -1,0 +1,3 @@
+# Optional final evaluation only; leave requirements.txt untouched.
+# Install after the project's original requirements are already installed.
+deepeval==4.3.2

@@ -1,0 +1,30 @@
+streamlit>=1.40,<2
+requests>=2.31,<3
+pymupdf>=1.25,<2
+beautifulsoup4>=4.12,<5
+groq>=0.25,<2
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+pytest>=8,<10
+
+# Step 2: local embeddings, LangChain text splitting and Chroma storage
+langchain-core>=1.0,<2
+langchain-text-splitters>=1.0,<2
+langchain-chroma>=1.0,<2
+langchain-huggingface>=1.0,<2
+sentence-transformers>=5.2,<6
+
+# Step 3: LangChain integration for Groq answer generation
+langchain-groq>=1.0,<2
+
+# Step 4 — FastAPI backend and HTTP tests
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.18,<1
+httpx>=0.27,<1
+
+# Step 5 — LangGraph career agent
+langgraph>=1.0,<2
+# Optional final evaluation only; leave requirements.txt untouched.
+# Install after the project's original requirements are already installed.
+deepeval==4.3.2

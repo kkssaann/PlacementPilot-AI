@@ -1,0 +1,383 @@
+{
+  "kind": "agent",
+  "mode": "groq_routing_only",
+  "created_at_utc": "2026-10-31T12:25:59.477832+00:00",
+  "note": "Tool selection/trace metrics only; do not interpret as final-answer quality or real-world job-search coverage.",
+  "summary": {
+    "evaluated": 20,
+    "failed_cases": 0,
+    "exact_tool_match": 1.0,
+    "tool_precision": 1.0,
+    "tool_recall": 1.0,
+    "tool_f1": 1.0,
+    "trace_order_valid": 1.0,
+    "micro_tool_precision": 1.0,
+    "micro_tool_recall": 1.0
+  },
+  "cases": [
+    {
+      "id": "new_internships",
+      "expected_tools": [
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "recent_data_analyst",
+      "expected_tools": [
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "razorpay_openings",
+      "expected_tools": [
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "java_vacancies",
+      "expected_tools": [
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "razor_indexed_tasks",
+      "expected_tools": [
+        "rag_retrieval"
+      ],
+      "observed_tools": [
+        "rag_retrieval"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "compare_indexed_jobs",
+      "expected_tools": [
+        "rag_retrieval"
+      ],
+      "observed_tools": [
+        "rag_retrieval"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "sql_review",
+      "expected_tools": [
+        "study_plan"
+      ],
+      "observed_tools": [
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "langgraph_learning",
+      "expected_tools": [
+        "study_plan"
+      ],
+      "observed_tools": [
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "vector_revision",
+      "expected_tools": [
+        "study_plan"
+      ],
+      "observed_tools": [
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "data_match",
+      "expected_tools": [
+        "match_skills",
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "genai_gaps",
+      "expected_tools": [
+        "match_skills",
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "remote_llm_match",
+      "expected_tools": [
+        "match_skills",
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "current_plus_razor",
+      "expected_tools": [
+        "rag_retrieval",
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "rag_retrieval"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "genai_arch_current",
+      "expected_tools": [
+        "rag_retrieval",
+        "search_jobs"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "rag_retrieval"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "lynx_study",
+      "expected_tools": [
+        "rag_retrieval",
+        "study_plan"
+      ],
+      "observed_tools": [
+        "rag_retrieval",
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "razor_study",
+      "expected_tools": [
+        "rag_retrieval",
+        "study_plan"
+      ],
+      "observed_tools": [
+        "rag_retrieval",
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "search_match_plan",
+      "expected_tools": [
+        "match_skills",
+        "search_jobs",
+        "study_plan"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills",
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 3,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "ai_search_match_plan",
+      "expected_tools": [
+        "match_skills",
+        "search_jobs",
+        "study_plan"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills",
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 3,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "all_four",
+      "expected_tools": [
+        "match_skills",
+        "rag_retrieval",
+        "search_jobs",
+        "study_plan"
+      ],
+      "observed_tools": [
+        "search_jobs",
+        "match_skills",
+        "rag_retrieval",
+        "study_plan"
+      ],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 4,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "id": "arithmetic_no_tools",
+      "expected_tools": [],
+      "observed_tools": [],
+      "exact_tool_match": 1,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "tool_f1": 1.0,
+      "trace_order_valid": true,
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0
+    }
+  ]
+}

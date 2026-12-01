@@ -1,0 +1,18 @@
+[
+  {
+    "id": "placement_policy_eligibility",
+    "question": "What does my placement policy say about minimum eligibility?",
+    "kind": "pdf",
+    "k": 5,
+    "expected_sources": ["REPLACE_WITH_YOUR_INDEXED_PDF.pdf"],
+    "expected_answer_terms": []
+  },
+  {
+    "id": "indexed_job_requirements",
+    "question": "Which skills does the indexed AI Engineer job description require?",
+    "kind": "job",
+    "k": 5,
+    "expected_sources": ["REPLACE_WITH_YOUR_INDEXED_JOB_SOURCE_NAME"],
+    "expected_answer_terms": []
+  }
+]

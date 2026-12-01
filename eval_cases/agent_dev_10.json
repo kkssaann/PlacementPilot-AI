@@ -1,0 +1,84 @@
+[
+  {
+    "id": "fresh_ai_jobs",
+    "question": "Find current AI Engineer job vacancies in Bengaluru and give official application links.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "remote_ml",
+    "question": "Look for newly posted remote ML engineering roles; I want real listings.",
+    "expected_tools": [
+      "search_jobs"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "pdf_eligibility",
+    "question": "What eligibility cutoff is written in the placement-policy PDF I indexed?",
+    "expected_tools": [
+      "rag_retrieval"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "lynx_indexed_timezone",
+    "question": "In my indexed Lynx India job description, what overlap with Pacific hours is required?",
+    "expected_tools": [
+      "rag_retrieval"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "python_plan",
+    "question": "Give me a four-week Python study schedule without searching for jobs.",
+    "expected_tools": [
+      "study_plan"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "ml_skills_match",
+    "question": "Find currently open ML Engineer positions and compare them to my Python, scikit-learn and SQL skills.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "backend_match",
+    "question": "Search active Java backend roles and evaluate my Spring Boot and MySQL skills against them.",
+    "expected_tools": [
+      "search_jobs",
+      "match_skills"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "fresh_plus_rag",
+    "question": "Find current RAG engineer vacancies and summarize the RAG responsibilities written in the Lynx job description I indexed.",
+    "expected_tools": [
+      "search_jobs",
+      "rag_retrieval"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "policy_study",
+    "question": "Using the placement-policy document I indexed, make a preparation schedule for the eligibility topics it mentions.",
+    "expected_tools": [
+      "rag_retrieval",
+      "study_plan"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "greeting_no_tools",
+    "question": "Hello! Please introduce yourself in a single sentence without running any tools.",
+    "expected_tools": [],
+    "split": "dev"
+  }
+]

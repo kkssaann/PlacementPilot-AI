@@ -1,0 +1,28 @@
+[
+  {
+    "id": "find_live_jobs",
+    "question": "Find current AI Engineer job openings in Bengaluru and provide the posting links.",
+    "expected_tools": ["search_jobs"]
+  },
+  {
+    "id": "placement_document_question",
+    "question": "What does the placement policy PDF that I indexed say about eligibility requirements?",
+    "expected_tools": ["rag_retrieval"]
+  },
+  {
+    "id": "study_preparation",
+    "question": "Give me a study plan to prepare for GenAI engineering interviews.",
+    "expected_tools": ["study_plan"]
+  },
+  {
+    "id": "combined_career_workflow",
+    "question": "Find machine learning jobs, compare their requirements to my resume skills, and suggest what to study next.",
+    "skills": ["Python", "SQL", "LangChain"],
+    "expected_tools": ["search_jobs", "match_skills", "study_plan"]
+  },
+  {
+    "id": "multi_tool_rag_workflow",
+    "question": "Find AI jobs and explain what my indexed placement documents say about these jobs.",
+    "expected_tools": ["search_jobs", "rag_retrieval"]
+  }
+]

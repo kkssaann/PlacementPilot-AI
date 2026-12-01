@@ -1,0 +1,82 @@
+{
+  "kind": "agent",
+  "created_at_utc": "2026-10-31T16:25:58.233402+00:00",
+  "judge": "groq/openai/gpt-oss-120b",
+  "dataset_size": 10,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 0,
+    "failed_cases": 10,
+    "exact_tool_match": null,
+    "tool_precision": null,
+    "tool_recall": null,
+    "tool_f1": null,
+    "trace_order_valid": null,
+    "micro_tool_precision": 1.0,
+    "micro_tool_recall": 1.0
+  },
+  "deepeval_summary": {
+    "tool_correctness": {
+      "mean": null,
+      "judged": 0,
+      "total": 10
+    },
+    "answer_quality": {
+      "mean": null,
+      "judged": 0,
+      "total": 10
+    }
+  },
+  "cases": [
+    {
+      "id": "new_internships",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "razor_indexed_tasks",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "sql_review",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "data_match",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "genai_gaps",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "current_plus_razor",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "lynx_study",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "search_match_plan",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "all_four",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    },
+    {
+      "id": "arithmetic_no_tools",
+      "error": "ValueError",
+      "error_detail": "groq_rate_limit"
+    }
+  ]
+}

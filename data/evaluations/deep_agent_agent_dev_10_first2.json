@@ -1,0 +1,98 @@
+{
+  "kind": "agent",
+  "created_at_utc": "2026-10-31T12:49:14.750262+00:00",
+  "judge": "groq/openai/gpt-oss-20b",
+  "dataset_size": 2,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 2,
+    "failed_cases": 0,
+    "exact_tool_match": 1.0,
+    "tool_precision": 1.0,
+    "tool_recall": 1.0,
+    "tool_f1": 1.0,
+    "trace_order_valid": 1.0,
+    "micro_tool_precision": 1.0,
+    "micro_tool_recall": 1.0
+  },
+  "deepeval_summary": {
+    "tool_correctness": {
+      "mean": 1.0,
+      "judged": 2,
+      "total": 2
+    },
+    "answer_quality": {
+      "mean": 0.7,
+      "judged": 2,
+      "total": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "fresh_ai_jobs",
+      "custom": {
+        "id": "fresh_ai_jobs",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.7,
+          "passed": true,
+          "reason": "The answer lists AI‑related openings with links, but none are titled “AI Engineer,” so it partially meets the request and clearly states the limitation. It also provides official application links, which is correct. However, it adds generic resume and interview advice that was not asked for, slightly diluting focus on the specific request."
+        }
+      }
+    },
+    {
+      "id": "remote_ml",
+      "custom": {
+        "id": "remote_ml",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.7,
+          "passed": true,
+          "reason": "The answer lists several remote ML engineering roles with links, directly addressing the request for real listings. However, it adds generic application tips that are not part of the user’s specific ask, and there is no confirmation that the listed positions are newly posted or verified, which could be seen as ungrounded. Overall, it meets the core requirement but includes extraneous content and potential uncertainty about authenticity."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "kind": "agent",
+  "created_at_utc": "2026-10-31T15:56:52.573416+00:00",
+  "judge": "groq/openai/gpt-oss-120b",
+  "dataset_size": 1,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 1,
+    "failed_cases": 0,
+    "exact_tool_match": 1.0,
+    "tool_precision": 1.0,
+    "tool_recall": 1.0,
+    "tool_f1": 1.0,
+    "trace_order_valid": 1.0,
+    "micro_tool_precision": 1.0,
+    "micro_tool_recall": 1.0
+  },
+  "deepeval_summary": {
+    "tool_correctness": {
+      "mean": 1.0,
+      "judged": 1,
+      "total": 1
+    },
+    "answer_quality": {
+      "mean": 0.4,
+      "judged": 1,
+      "total": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "new_internships",
+      "custom": {
+        "id": "new_internships",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.4,
+          "passed": false,
+          "reason": "The response provides a single listing, but the role is an AI Engineer position rather than a clear internship, and it notes uncertainty about internship availability. It includes a specific link, which may be fabricated, and adds generic application advice that was not requested. While it attempts to address the request, the answer is incomplete and potentially inaccurate."
+        }
+      }
+    }
+  ]
+}

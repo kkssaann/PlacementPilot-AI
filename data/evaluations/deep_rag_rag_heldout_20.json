@@ -1,0 +1,550 @@
+{
+  "kind": "rag",
+  "created_at_utc": "2026-10-31T13:00:29.498481+00:00",
+  "judge": "groq/openai/gpt-oss-20b",
+  "dataset_size": 20,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 14,
+    "failed_cases": 6,
+    "hit_at_k": 1.0,
+    "precision_at_k": 0.686,
+    "recall_at_k": 1.0,
+    "reciprocal_rank": 0.964,
+    "citations_present": 0.571,
+    "citation_numbers_valid": 0.571,
+    "answer_term_coverage": 0.607
+  },
+  "deepeval_summary": {
+    "faithfulness": {
+      "mean": 1.0,
+      "judged": 5,
+      "total": 20
+    },
+    "answer_relevancy": {
+      "mean": 0.9,
+      "judged": 10,
+      "total": 20
+    }
+  },
+  "cases": [
+    {
+      "id": "lynx_experience",
+      "custom": {
+        "id": "lynx_experience",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context."
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer directly addresses the question about Lynx's India AI engineer position and accurately states the required software/ML engineering and LLM experience, with no irrelevant content."
+        }
+      }
+    },
+    {
+      "id": "lynx_engineering_practices",
+      "error": "ValueError"
+    },
+    {
+      "id": "lynx_memory_graph",
+      "custom": {
+        "id": "lynx_memory_graph",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer fully addresses the question about the India-based engineer at Lynx and their work with knowledge graphs and application state, with no irrelevant content."
+        }
+      }
+    },
+    {
+      "id": "lynx_feedback",
+      "custom": {
+        "id": "lynx_feedback",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer fully addresses the question without any irrelevant statements, providing a clear and complete explanation of the feedback sources used to debug and improve Lynx engineering AI systems."
+        }
+      }
+    },
+    {
+      "id": "lynx_collaboration",
+      "error": "ValueError"
+    },
+    {
+      "id": "architect_cloud",
+      "custom": {
+        "id": "architect_cloud",
+        "expected_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Razorpay — AI Builder"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 0.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer directly lists the major public cloud vendors relevant to the Lynx US architecture role without any irrelevant content."
+        }
+      }
+    },
+    {
+      "id": "architect_evaluation",
+      "custom": {
+        "id": "architect_evaluation",
+        "expected_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 0.5
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "architect_languages",
+      "custom": {
+        "id": "architect_languages",
+        "expected_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context."
+        },
+        "answer_relevancy": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "architect_data",
+      "error": "ValueError"
+    },
+    {
+      "id": "architect_industry",
+      "custom": {
+        "id": "architect_industry",
+        "expected_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Razorpay — AI Builder"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 0.5
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context."
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer directly addresses the question without any irrelevant statements, providing a clear and concise response."
+        }
+      }
+    },
+    {
+      "id": "razor_background",
+      "error": "ValueError"
+    },
+    {
+      "id": "razor_rapid_tools",
+      "custom": {
+        "id": "razor_rapid_tools",
+        "expected_sources": [
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 0.5
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer fully addresses the question without any irrelevant statements, providing a clear and concise recommendation for tooling options."
+        }
+      }
+    },
+    {
+      "id": "razor_problem_impact",
+      "custom": {
+        "id": "razor_problem_impact",
+        "expected_sources": [
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 0.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context."
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the response fully addresses the question without any irrelevant statements, providing clear guidance on how AI Builders at Razorpay evaluate business problems."
+        }
+      }
+    },
+    {
+      "id": "razor_evidence",
+      "custom": {
+        "id": "razor_evidence",
+        "expected_sources": [
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 0.5
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context."
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer fully addresses the question with no irrelevant statements, providing clear evidence of hands‑on product building that Razorpay values for the AI Builder position."
+        }
+      }
+    },
+    {
+      "id": "razor_nice_to_have",
+      "custom": {
+        "id": "razor_nice_to_have",
+        "expected_sources": [
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder",
+          "Razorpay — AI Builder"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "compare_agent_architecture",
+      "custom": {
+        "id": "compare_agent_architecture",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — AI Engineer (India)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": true,
+        "citation_numbers_valid": true,
+        "answer_term_coverage": 1.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The score is 1.00 because the answer fully addresses the differences between the India engineering and US architecture roles at Lynx in terms of agentic systems and retrieval, with no irrelevant content."
+        }
+      }
+    },
+    {
+      "id": "compare_lynx_razor",
+      "custom": {
+        "id": "compare_lynx_razor",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Razorpay — AI Builder",
+          "Lynx Analytics — AI Engineer (India)",
+          "Razorpay — AI Builder",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 0.0
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": 0.0,
+          "passed": false,
+          "reason": "The score is 0.00 because the answer contains no information about Lynx's India engineering focus or Razorpay's shipping expectations, making it entirely irrelevant."
+        }
+      }
+    },
+    {
+      "id": "compare_stakeholders",
+      "error": "ValueError"
+    },
+    {
+      "id": "compare_engineer_builder",
+      "custom": {
+        "id": "compare_engineer_builder",
+        "expected_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Razorpay — AI Builder"
+        ],
+        "retrieved_sources": [
+          "Lynx Analytics — AI Engineer (India)",
+          "Razorpay — AI Builder",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+          "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+        ],
+        "hit_at_k": 1,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "model_called": true,
+        "citations_present": false,
+        "citation_numbers_valid": false,
+        "answer_term_coverage": 0.5
+      },
+      "deepeval": {
+        "faithfulness": {
+          "score": null,
+          "error": "RateLimitError"
+        },
+        "answer_relevancy": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "compare_all_three",
+      "error": "ValueError"
+    }
+  ]
+}

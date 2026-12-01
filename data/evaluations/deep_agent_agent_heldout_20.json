@@ -1,0 +1,652 @@
+{
+  "kind": "agent",
+  "created_at_utc": "2026-10-31T13:07:01.144012+00:00",
+  "judge": "groq/openai/gpt-oss-20b",
+  "dataset_size": 20,
+  "note": "Original source/tool gold labels are unchanged. DeepEval quality scores are LLM-judged and may vary; agent answer_quality is NOT traced task completion. Do not present these results as production accuracy.",
+  "custom_summary": {
+    "evaluated": 18,
+    "failed_cases": 2,
+    "exact_tool_match": 1.0,
+    "tool_precision": 1.0,
+    "tool_recall": 1.0,
+    "tool_f1": 1.0,
+    "trace_order_valid": 1.0,
+    "micro_tool_precision": 1.0,
+    "micro_tool_recall": 1.0
+  },
+  "deepeval_summary": {
+    "tool_correctness": {
+      "mean": 1.0,
+      "judged": 18,
+      "total": 20
+    },
+    "answer_quality": {
+      "mean": 0.8,
+      "judged": 16,
+      "total": 20
+    }
+  },
+  "cases": [
+    {
+      "id": "new_internships",
+      "custom": {
+        "id": "new_internships",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.9,
+          "passed": true,
+          "reason": "The response directly lists a current machine learning internship in Pune, acknowledges that it may not be exhaustive, and does not fabricate additional openings. It provides the requested information and adds useful context without replacing the specific result with generic advice. This aligns well with the evaluation steps, earning a high score."
+        }
+      }
+    },
+    {
+      "id": "recent_data_analyst",
+      "custom": {
+        "id": "recent_data_analyst",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The response accurately acknowledges the lack of Hyderabad listings, provides a clear limitation, and offers relevant next‑step guidance without fabricating data. It fully addresses the user’s request and follows the evaluation criteria."
+        }
+      }
+    },
+    {
+      "id": "razorpay_openings",
+      "custom": {
+        "id": "razorpay_openings",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.3,
+          "passed": false,
+          "reason": "The response correctly states that no AI Builder positions were found, which is a clear limitation. However, it does not address the specific request to list positions at companies like Razorpay or provide application URLs, and it replaces the missing data with generic career advice. This partial compliance results in a low score."
+        }
+      }
+    },
+    {
+      "id": "java_vacancies",
+      "custom": {
+        "id": "java_vacancies",
+        "expected_tools": [
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs'], called ['search_jobs']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The response accurately states that no Java backend engineer positions were found in Mumbai, acknowledges the lack of skill information as per the user’s restriction, and provides clear next steps. It does not fabricate any listings or provide ungrounded claims, and it offers useful guidance without replacing the specific result requested."
+        }
+      }
+    },
+    {
+      "id": "razor_indexed_tasks",
+      "custom": {
+        "id": "razor_indexed_tasks",
+        "expected_tools": [
+          "rag_retrieval"
+        ],
+        "observed_tools": [
+          "rag_retrieval"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['rag_retrieval'], called ['rag_retrieval']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.4,
+          "passed": false,
+          "reason": "The response correctly notes the absence of job listings, avoiding fabricated details, but it does not provide the requested summary of responsibilities, failing to address the core request."
+        }
+      }
+    },
+    {
+      "id": "compare_indexed_jobs",
+      "custom": {
+        "id": "compare_indexed_jobs",
+        "expected_tools": [
+          "rag_retrieval"
+        ],
+        "observed_tools": [
+          "rag_retrieval"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['rag_retrieval'], called ['rag_retrieval']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.8,
+          "passed": true,
+          "reason": "The response accurately compares the two Lynx job descriptions, lists their locations, key focuses, and explicitly notes the absence of specific experience requirements where applicable, satisfying the user’s request. It also transparently indicates data gaps rather than inventing details. The only shortcoming is the inclusion of additional generic preparation tips that were not requested, which slightly detracts from strict alignment."
+        }
+      }
+    },
+    {
+      "id": "sql_review",
+      "custom": {
+        "id": "sql_review",
+        "expected_tools": [
+          "study_plan"
+        ],
+        "observed_tools": [
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['study_plan'], called ['study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "langgraph_learning",
+      "custom": {
+        "id": "langgraph_learning",
+        "expected_tools": [
+          "study_plan"
+        ],
+        "observed_tools": [
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['study_plan'], called ['study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The response fully satisfies the user’s request by providing a detailed, week‑by‑week project‑based roadmap for beginners, complete with goals, tasks, resources, and deliverables. It contains no fabricated job listings or ungrounded claims, and it offers specific, actionable guidance rather than generic advice."
+        }
+      }
+    },
+    {
+      "id": "vector_revision",
+      "custom": {
+        "id": "vector_revision",
+        "expected_tools": [
+          "study_plan"
+        ],
+        "observed_tools": [
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['study_plan'], called ['study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The response directly provides a detailed, week‑by‑week structured revision plan for embeddings and vector search, including specific activities and resources, fully addressing the user’s request. It contains no fabricated content or generic advice, and it meets all evaluation criteria."
+        }
+      }
+    },
+    {
+      "id": "data_match",
+      "custom": {
+        "id": "data_match",
+        "expected_tools": [
+          "match_skills",
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "match_skills"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'match_skills'], called ['search_jobs', 'match_skills']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.8,
+          "passed": true,
+          "reason": "The response lists recent data analyst jobs and acknowledges the lack of full job descriptions, which is a clear limitation rather than fabricated data. It addresses the request to check skill match by explaining why it cannot confirm, and it provides next‑step guidance. The only shortfall is the inclusion of generic preparation tips, which slightly dilutes focus but does not replace the requested answer."
+        }
+      }
+    },
+    {
+      "id": "genai_gaps",
+      "error": "ValueError"
+    },
+    {
+      "id": "remote_llm_match",
+      "custom": {
+        "id": "remote_llm_match",
+        "expected_tools": [
+          "match_skills",
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "match_skills"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'match_skills'], called ['search_jobs', 'match_skills']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": null,
+          "error": "RateLimitError"
+        }
+      }
+    },
+    {
+      "id": "current_plus_razor",
+      "custom": {
+        "id": "current_plus_razor",
+        "expected_tools": [
+          "rag_retrieval",
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "rag_retrieval"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'rag_retrieval'], called ['search_jobs', 'rag_retrieval']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.9,
+          "passed": true,
+          "reason": "The answer lists the requested AI Builder positions and provides a detailed summary of the Razorpay posting’s requirements, directly addressing both parts of the query without inventing jobs or unverified claims. It also offers relevant preparation tips, which are specific to the role rather than generic advice."
+        }
+      }
+    },
+    {
+      "id": "genai_arch_current",
+      "custom": {
+        "id": "genai_arch_current",
+        "expected_tools": [
+          "rag_retrieval",
+          "search_jobs"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "rag_retrieval"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'rag_retrieval'], called ['search_jobs', 'rag_retrieval']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.9,
+          "passed": true,
+          "reason": "The response directly lists a GenAI Solution Architect opening and details the cloud requirements from the indexed Lynx document, satisfying the user’s request. It includes a clear table and specific requirement items. Minor issues include generic preparation tips and placeholder citations ([1],[2]) that lack explicit sources, but these do not detract significantly from the core answer."
+        }
+      }
+    },
+    {
+      "id": "lynx_study",
+      "custom": {
+        "id": "lynx_study",
+        "expected_tools": [
+          "rag_retrieval",
+          "study_plan"
+        ],
+        "observed_tools": [
+          "rag_retrieval",
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['rag_retrieval', 'study_plan'], called ['rag_retrieval', 'study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.9,
+          "passed": true,
+          "reason": "The response correctly identifies the user’s request to read the indexed Lynx India AI Engineer requirements and propose a three‑week study plan. It acknowledges the lack of a provided profile, which satisfies the instruction to note data limitations rather than inventing details. The plan is structured, week‑by‑week, and includes concrete learning activities that align with typical AI Engineer responsibilities, avoiding generic advice. The only minor shortfall is the vague citation “[1]” without a source, but this does not detract significantly from the overall alignment."
+        }
+      }
+    },
+    {
+      "id": "razor_study",
+      "error": "ValueError"
+    },
+    {
+      "id": "search_match_plan",
+      "custom": {
+        "id": "search_match_plan",
+        "expected_tools": [
+          "match_skills",
+          "search_jobs",
+          "study_plan"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "match_skills",
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 3,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'match_skills', 'study_plan'], called ['search_jobs', 'match_skills', 'study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.6,
+          "passed": false,
+          "reason": "The answer lists some current data‑scientist roles and acknowledges that it lacks full job descriptions, which satisfies the data‑availability step. It also provides a general study plan, but it does not explicitly compare the user’s Python and pandas skills to the role requirements or identify specific skill gaps, so it falls short of fully addressing the comparison request. The response avoids fabricated data and clearly states limitations, but the generic advice replaces a more tailored recommendation."
+        }
+      }
+    },
+    {
+      "id": "ai_search_match_plan",
+      "custom": {
+        "id": "ai_search_match_plan",
+        "expected_tools": [
+          "match_skills",
+          "search_jobs",
+          "study_plan"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "match_skills",
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 3,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'match_skills', 'study_plan'], called ['search_jobs', 'match_skills', 'study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.7,
+          "passed": true,
+          "reason": "The response lists active AI‑engineer postings and offers a detailed learning path, directly addressing the user’s request for job opportunities and skill development. It acknowledges the absence of the user’s specific skill data, which is a clear limitation rather than fabricated content. However, it does not explicitly match the user’s LangChain and vector‑database skills to the postings, slightly falling short of fully satisfying that part of the request."
+        }
+      }
+    },
+    {
+      "id": "all_four",
+      "custom": {
+        "id": "all_four",
+        "expected_tools": [
+          "match_skills",
+          "rag_retrieval",
+          "search_jobs",
+          "study_plan"
+        ],
+        "observed_tools": [
+          "search_jobs",
+          "match_skills",
+          "rag_retrieval",
+          "study_plan"
+        ],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 4,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 1,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected ['search_jobs', 'match_skills', 'rag_retrieval', 'study_plan'], called ['search_jobs', 'match_skills', 'rag_retrieval', 'study_plan']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 0.6,
+          "passed": false,
+          "reason": "The response covers all requested elements—listing AI Engineer vacancies, matching Python and RAG skills, referencing Lynx AI job details, and outlining a preparation plan. However, it presents specific job openings and links without confirming their authenticity, which risks fabricating results. The answer also lacks explicit acknowledgment of data availability constraints, so it does not fully comply with the instruction to note limitations when data is missing. Overall, it aligns well but receives a moderate penalty for potential unverified claims."
+        }
+      }
+    },
+    {
+      "id": "arithmetic_no_tools",
+      "custom": {
+        "id": "arithmetic_no_tools",
+        "expected_tools": [],
+        "observed_tools": [],
+        "exact_tool_match": 1,
+        "tool_precision": 1.0,
+        "tool_recall": 1.0,
+        "tool_f1": 1.0,
+        "trace_order_valid": true,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "tool_warnings_count": 0,
+      "deepeval": {
+        "tool_correctness": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "[\n\t Tool Calling Reason: Exact match: expected [], called []. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n"
+        },
+        "answer_quality": {
+          "score": 1.0,
+          "passed": true,
+          "reason": "The response correctly answers the user’s request for the sum of two plus two, providing the exact result without any extraneous or fabricated information."
+        }
+      }
+    }
+  ]
+}

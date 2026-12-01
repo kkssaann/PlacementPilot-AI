@@ -1,0 +1,362 @@
+{
+  "kind": "rag",
+  "mode": "retrieval_only",
+  "created_at_utc": "2026-11-25T07:07:54.108486+00:00",
+  "note": "Manual source labels; no LLM-as-judge. Citation validity checks numbering only. Answer-term coverage is lexical, not semantic correctness or faithfulness.",
+  "summary": {
+    "evaluated": 20,
+    "failed_cases": 0,
+    "hit_at_k": 0.95,
+    "precision_at_k": 0.41,
+    "recall_at_k": 0.933,
+    "reciprocal_rank": 0.793
+  },
+  "cases": [
+    {
+      "id": "lynx_experience",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — Associate Manager, AEO",
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "lynx_engineering_practices",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — Associate Manager, AEO",
+        "Lynx Analytics — Data Scientist and Senior Data Scientist | Walk-in Drive | Pune",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "lynx_memory_graph",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Data Scientist (India)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Fullstack Developer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "lynx_feedback",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — Associate Manager, AEO",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "lynx_collaboration",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Data Scientist and Senior Data Scientist | Walk-in Drive | Pune"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "architect_cloud",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior Data Scientist (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": "architect_evaluation",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior Data Scientist (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.333
+    },
+    {
+      "id": "architect_languages",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": "architect_data",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior Data Scientist (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "architect_industry",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Sales Director (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "id": "razor_background",
+      "expected_sources": [
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Razorpay — AI Builder",
+        "Razorpay — Engineering Manager",
+        "Razorpay — AI Builder",
+        "Razorpay — Executive, Finance",
+        "Razorpay — Associate Manager, AEO"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "razor_rapid_tools",
+      "expected_sources": [
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Razorpay — Lead Communication Designer",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — AI Builder",
+        "Razorpay — AI Builder",
+        "Razorpay — Executive, Finance"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.333
+    },
+    {
+      "id": "razor_problem_impact",
+      "expected_sources": [
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Razorpay — AI Builder",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — AI Builder",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — AI Builder"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "razor_evidence",
+      "expected_sources": [
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Razorpay — AI Builder",
+        "Razorpay — AI Builder",
+        "Razorpay — Lead Communication Designer",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — Associate Manager, Emerging Business (Key Accounts)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "razor_nice_to_have",
+      "expected_sources": [
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Razorpay — AI Builder",
+        "Razorpay — Lead Communication Designer",
+        "Razorpay — AI Builder",
+        "Razorpay — Lead Communication Designer",
+        "Razorpay — Associate Manager, AEO"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "compare_agent_architecture",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Lynx Analytics — Senior / Business Consultant (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "compare_lynx_razor",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Senior / Business Consultant (US)",
+        "Razorpay — Product Manager II",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Fullstack Developer (India)",
+        "Razorpay — Product Manager II"
+      ],
+      "hit_at_k": 0,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "id": "compare_stakeholders",
+      "expected_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Razorpay — Executive, Finance",
+        "Razorpay — Associate Manager, Emerging Business (Key Accounts)",
+        "Razorpay — AI Builder"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "compare_engineer_builder",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — Associate Manager, AEO",
+        "Razorpay — AI Builder",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "compare_all_three",
+      "expected_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Razorpay — AI Builder"
+      ],
+      "retrieved_sources": [
+        "Lynx Analytics — AI Engineer (India)",
+        "Razorpay — Associate Manager, AEO",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Lynx Analytics — Solution Architect - GenAI, Data & Applications (US)",
+        "Razorpay — Associate Manager, AEO"
+      ],
+      "hit_at_k": 1,
+      "precision_at_k": 0.6,
+      "recall_at_k": 0.667,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}
